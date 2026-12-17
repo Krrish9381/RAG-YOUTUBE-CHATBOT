@@ -1,0 +1,12 @@
+youtube-transcript-api
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+python-dotenv
+gradio
+ipykernel
